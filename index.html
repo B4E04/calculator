@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator Modern</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="calculator">
+            <div class="header">
+                <h2>Kalkulator</h2>
+                <button id="theme-toggle" class="theme-btn">☀️</button>
+            </div>
+            <input type="text" id="display" disabled>
+            <div class="buttons">
+                <button onclick="clearDisplay()" class="btn operator">C</button>
+                <button onclick="deleteChar()" class="btn operator">DEL</button>
+                <button onclick="appendToDisplay('/')" class="btn operator">/</button>
+                <button onclick="appendToDisplay('*')" class="btn operator">×</button>
+
+                <button onclick="appendToDisplay('7')" class="btn number">7</button>
+                <button onclick="appendToDisplay('8')" class="btn number">8</button>
+                <button onclick="appendToDisplay('9')" class="btn number">9</button>
+                <button onclick="appendToDisplay('-')" class="btn operator">-</button>
+
+                <button onclick="appendToDisplay('4')" class="btn number">4</button>
+                <button onclick="appendToDisplay('5')" class="btn number">5</button>
+                <button onclick="appendToDisplay('6')" class="btn number">6</button>
+                <button onclick="appendToDisplay('+')" class="btn operator">+</button>
+
+                <button onclick="appendToDisplay('1')" class="btn number">1</button>
+                <button onclick="appendToDisplay('2')" class="btn number">2</button>
+                <button onclick="appendToDisplay('3')" class="btn number">3</button>
+                <button onclick="calculate()" class="btn equals" rowspan="2">=</button>
+
+                <button onclick="appendToDisplay('0')" class="btn number zero">0</button>
+                <button onclick="appendToDisplay('.')" class="btn number">.</button>
+            </div>
+        </div>
+
+        <div class="history">
+            <div class="header">
+                <h3>Histori Perhitungan</h3>
+                <button onclick="clearHistory()" class="clear-btn">Hapus</button>
+            </div>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
